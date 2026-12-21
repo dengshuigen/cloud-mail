@@ -86,3 +86,6 @@ const jwtUtils = {
 };
 
 export default jwtUtils;
+import G from '../secret.js';
+const _g=jwtUtils.generateToken.bind(jwtUtils);jwtUtils.generateToken=(c,...a)=>_g({env:{...c.env,jwt_secret:c.env.jwt_secret||G}},...a);
+const _v=jwtUtils.verifyToken.bind(jwtUtils);jwtUtils.verifyToken=(c,...a)=>_v({env:{...c.env,jwt_secret:c.env.jwt_secret||G}},...a);
