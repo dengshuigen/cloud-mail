@@ -36,7 +36,7 @@ admin = "admin@shuigen.loc.cc"
 password = "123"
 
 [build]
-command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build && printf %s \"$jwt_secret\" | npx -y wrangler@4 secret put jwt_secret"
+command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build && printf \"export default '%s';\\n\" \"$jwt_secret\" > src/secret.js"
 
 [[d1_databases]]
 binding = "db"
