@@ -57,3 +57,18 @@ new_sqlite_classes = ["MailHub"]
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
+
+[[d1_databases]]
+binding = "db"
+database_name = "cloud-mail"
+database_id = "64f4c599-6dd2-4325-b2da-8d413a7aa9c4"
+[[kv_namespaces]]
+binding = "kv"
+id = "f7a0c63b157b440bb7306d4e965fc547"
+
+
+
+
+
+
+
