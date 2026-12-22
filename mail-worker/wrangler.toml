@@ -2,7 +2,7 @@ name = "cloud-mail"
 main = "src/index.js"
 compatibility_date = "2025-06-04"
 keep_vars = true
-routes = [{ pattern = "mail.shuigen.loc.cc", custom_domain = true }]
+routes = [{ pattern = "mail.dengtv.eu.cc", custom_domain = true }]
 
 [observability]
 enabled = true
@@ -31,9 +31,9 @@ tag = "v1"
 new_sqlite_classes = ["MailHub"]
 
 [vars]
-domain = ["shuigen.loc.cc"]
-admin = "admin@shuigen.loc.cc"
-password = "123"
+domain = ["dengtv.eu.cc"]
+admin = "admin@dengtv.eu.cc"
+# password and jwt_secret are set in Cloudflare dashboard variables
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build && printf \"export default '%s';\\n\" \"$jwt_secret\" > src/secret.js"
